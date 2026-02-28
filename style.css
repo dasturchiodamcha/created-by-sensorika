@@ -1,0 +1,22 @@
+@import url(https://fonts.googleapis.com/css?family=Fredoka:300,regular,500,600,700);
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Fredoka";
+}
+
+body {
+    height: 100vh;
+
+    /* flex */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: rgb(0, 0, 0);
+}
+
+h1 {
+    color: #ffffff;
+}
